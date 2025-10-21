@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+.env
+.git/
+.gitignore
+**/__pycache__/
+**/.pytest_cache/
+pytest.ini
+.opengenserve.db
+opengenserve.db
+/data/
